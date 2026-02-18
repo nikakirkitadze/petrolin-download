@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Download Petrolin</title>
+  <script>
+    (function () {
+      var ua = navigator.userAgent || navigator.vendor || window.opera;
+      var iosLink = "https://apps.apple.com/us/app/petrolin/id6758854255";
+      // TODO: Replace with actual Google Play link when available
+      var androidLink = iosLink;
+
+      if (/android/i.test(ua)) {
+        window.location.replace(androidLink);
+      } else if (/iPad|iPhone|iPod|Macintosh/.test(ua)) {
+        window.location.replace(iosLink);
+      } else {
+        window.location.replace(iosLink);
+      }
+    })();
+  </script>
+</head>
+<body>
+  <p>Redirecting to app store...</p>
+</body>
+</html>
